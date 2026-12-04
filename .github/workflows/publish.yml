@@ -148,7 +148,7 @@ jobs:
           gradle-version: wrapper
 
       - name: Fetch release secrets
-        uses: dopplerhq/secrets-fetch-action@v2.0.0
+        uses: dopplerhq/secrets-fetch-action@v2.0.1
         with:
           doppler-token: ${{ secrets.DOPPLER_TOKEN }}
           doppler-project: ${{ inputs.doppler_project }}
