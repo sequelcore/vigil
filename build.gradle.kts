@@ -85,7 +85,7 @@ spotless {
 
 // Checkstyle configuration
 checkstyle {
-    toolVersion = "13.6.0"
+    toolVersion = "14.5.0"
     configFile = file("${rootDir}/config/checkstyle/checkstyle.xml")
     isIgnoreFailures = false
 }
